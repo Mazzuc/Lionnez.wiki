@@ -44,6 +44,18 @@
 
 
 
+
+
+
+
+## 📄  Lista de Requisitos:
+
+
+<details close="classee">
+<summary><b>Lista de REquisitos Funcionais do Sistema</summary></b>
+
+
+
 | Nome| Descrição|
 | --- | --- |
 | `RF01` | O sistema deve permitir o cadastro de usuários dos dois diferentes níveis de acesso (funcionário – nível 2, e usuário comum – nível 1).|
@@ -57,6 +69,32 @@
 | `RF09` | O sistema deve permitir que o funcionário cadastre a dieta (nome do animal, hora da alimentação, quantidade de alimento, descrição).|
 | `RF10` | O sistema deve permitir que o usuário cadastre prontuários médicos (histórico médico, diagnóstico, vacinação, alergia, observações).  |
 | `RF11` | O sistema deve permitir que o funcionário altere, exclua e consulte os cadastros dos usuários, animais, habitats.|
+
+</details>
+
+
+
+<details close="classee">
+<summary><b>Lista de Requisitos Não Funcionais do Sistema</summary></b>
+
+
+| Nome | Tipo| Descrição |
+| :---         |     :---:      |          ---: |
+| RF01   | Segurança | Somente os usuários cadastrados podem usar o sistema. |
+| RF02     | Segurança| Somente os usuários cadastrados como “funcionário” podem ter acesso aos dois níveis de acesso do sistema (funcionário e usuário comum).|
+| RF03   | Segurança | O sistema deve ter recursos de backup automático e ser capaz de restaurar dados em caso de falhas ou perda de informações. |
+| RF04   | Usabilidade| do o sucesso ou insucesso de cadastramento seja inclusão, exclusão ou alteração devem aparecer por uma mensagem. |
+| RF04   | Usabilidade| A interface do sistema deve ser intuitiva, de fácil utilização e com boa usabilidade. |
+| RF06   | Desempenho| O sistema deve responder rapidamente às solicitações dos usuários, mesmo durante períodos de pico de uso. |
+| RF07   | Desempenho| O sistema deve ser de fácil manutenção, com atualizações e correções de bugs realizadas sem interrupções significativas. |
+| RF08   | Probabilidade| O sistema deve ser projetado de forma a ser executado em navegadores web. |
+
+
+
+
+</details>
+
+
 
 
 | `RF08` | |

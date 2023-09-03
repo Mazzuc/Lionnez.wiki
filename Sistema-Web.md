@@ -9,7 +9,7 @@
 - [ Mapa de Navegação da Aplicação ](#1)
 - [ Linguagem | Ferramentas](#1)
 - [ Diagramas: Classe, Caso de Uso, Sequência, Entidade Relacionamento ](#1)
-- [ Lista de Requisitos ](#1)
+- [ Lista de Requisitos: Funcionais, Não Funcionais e Normativos do Sistema ](#1)
 
 
 
@@ -40,7 +40,7 @@
 <details close="classee">
 <summary><b>Diagrama de Classes (Sistema - Zoologico)</summary></b>
 <h1 align="center"><img src= "https://github.com/Mazzuc/Lionnez/assets/101806906/3e679674-2744-47c0-a959-9872719445ad" heigth="600px" width="800px"/></h1>
-</details>
+</details> <br>
 
 
 

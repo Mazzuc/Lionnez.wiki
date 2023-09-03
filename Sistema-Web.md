@@ -52,7 +52,7 @@
 
 
 <details close="classee">
-<summary><b>Lista de REquisitos Funcionais do Sistema</summary></b>
+<summary><b>Lista de Requisitos Funcionais do Sistema</summary></b>
 
 
 
@@ -90,15 +90,23 @@
 | RF08   | Probabilidade| O sistema deve ser projetado de forma a ser executado em navegadores web. |
 
 
-
-
 </details>
 
 
 
 
-| `RF08` | |
-| `RF08` | |
-| `RF08` | |
+<details close="classee">
+<summary><b>Lista de Requisitos Normativos do Sistema</summary></b>
 
+
+
+| Nome| Descrição|
+| --- | --- |
+| `RF01` | O sistema deve garantir que todas as licenças e permissões necessárias para operar o zoológico estejam atualizadas e em conformidade..|
+| `RF02` | O banco de dados do sistema deve ser implementado com MSQL server.|
+| `RF03` | O sistema deve seguir as normas reconhecidas internacionalmente para garantir a segurança dos dados, como a ISO 27001.|
+| `RF04` | O sistema deve cumprir todas as leis e regulamentações locais, estaduais e federais relacionadas ao bem-estar e cuidado dos animais mantidos no zoológico.|
+| `RF05` | O sistema deve ser localhost. |
+
+</details>
 

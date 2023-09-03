@@ -1,0 +1,1 @@
+Características inicias do projeto

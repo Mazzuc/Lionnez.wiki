@@ -50,5 +50,5 @@ Características inicias do projeto
 </details><br>
 
 ## :hammer: Missão e Valores
-<p Align="justify"> ﾠﾠA Lionnez oferece a maior variedade de tecnológicos do mercado, sendo ilustre em fornecer softwares de qualidade para quaisquer empreendimentos. Além do nosso total comprometimento, visamos pela responsabilidade - com o objetivo de fornecer um excelente resultado, sendo guiado pela agilidade, flexibilidade e criatividade, no intuito de alcançar o ideal sistema para o cliente. Diferenciada das demais, a Lionnez é o lugar o qual as pessoas procuram para dar um nome as suas ideias, obter um sistema profissional, atrair clientes e gerenciar seu trabalho.  </p>
+<p Align="justify"> ﾠ ﾠ ﾠﾠA Lionnez oferece a maior variedade de tecnológicos do mercado, sendo ilustre em fornecer softwares de qualidade para quaisquer empreendimentos. Além do nosso total comprometimento, visamos pela responsabilidade - com o objetivo de fornecer um excelente resultado, sendo guiado pela agilidade, flexibilidade e criatividade, no intuito de alcançar o ideal sistema para o cliente. Diferenciada das demais, a Lionnez é o lugar o qual as pessoas procuram para dar um nome as suas ideias, obter um sistema profissional, atrair clientes e gerenciar seu trabalho.  </p>
 

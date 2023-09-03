@@ -1,5 +1,5 @@
 Lionnez - @lionneztcc@gmail.com <br>
-Todos os direitos reservados - Distribuído sob a licença GPL. 
+Todos os direitos reservados - Distribuído sob a licença MIT. 
 
 Para mais informações, acesse: <br>
 <a href="https://github.com/Mazzuc/Lionnez/wiki">Home;</a><br>

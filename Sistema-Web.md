@@ -15,7 +15,24 @@
 
 </details><br>
 
+## 💻  Protótipo da Aplicação:
 
+<details close="classee">
+<summary><b>Design do Sistema:</summary></b>
+</details>
+<br>
+
+## 🗺️ Mapa de Navegação da Aplicação:
+<details close="classee">
+<summary><b>Mapa de Nevegação:</summary></b>
+</details><br>
+
+
+## 🔨 Linguagem | Ferramentas: 
+- `Java `
+- `Android `
+- `Paradigma de orientação a objetos `
+<br>
 
 ## 💹  Diagramas e Modelos:
 <details close="classe">

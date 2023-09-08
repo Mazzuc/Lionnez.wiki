@@ -12,8 +12,6 @@ Características inicias do projeto
 - [ Desenvolvedores ](#Desenvolvedores)
 - [ Identidade Visual](#funcionalidades)
 - [ Identidade: Missão e Valores ](#identidade)
-- [ Mapa de Navegação da Aplicação ](#1)
-- [ Protótipo da Aplicação](#1)
 
 </details>
 
@@ -54,4 +52,3 @@ Características inicias do projeto
 
 ## 🖇️  Missão e Valores
 <p Align="justify"> ﾠ ﾠ ﾠﾠA Lionnez oferece a maior variedade de tecnológicos do mercado, sendo ilustre em fornecer softwares de qualidade para quaisquer empreendimentos. Além do nosso total comprometimento, visamos pela responsabilidade - com o objetivo de fornecer um excelente resultado, sendo guiado pela agilidade, flexibilidade e criatividade, no intuito de alcançar o ideal sistema para o cliente. Diferenciada das demais, a Lionnez é o lugar o qual as pessoas procuram para dar um nome as suas ideias, obter um sistema profissional, atrair clientes e gerenciar seu trabalho.  </p>
-

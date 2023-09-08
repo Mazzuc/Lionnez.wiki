@@ -58,17 +58,12 @@
 
 | Nome| Descrição|
 | --- | --- |
-| `RF01` | O sistema deve permitir o cadastro de usuários dos dois diferentes níveis de acesso (funcionário – nível 2, e usuário comum – nível 1).|
-| `RF02` | O sistema deve conseguir diferenciar os diferentes níveis de acesso (funcionário – nível 2, e usuário comum – nível 1).|
-| `RF03` | O sistema deve permitir que o usuário depois de cadastrado, consiga efetuar o login.|
-| `RF04` | O sistema deve permitir que o usuário nível 1 efetue a compra de ingressos.|
-| `RF05` | O sistema deve oferecer diferentes formas de pagamento para o usuário de nível 1 comprar os ingressos (pix, cartão de crédi| `RF08` | |
-| `RF06` | O sistema deve emitir, depois do pagamento, a nota fiscal comprovando a compra.|
-| `RF07` | O sistema deve permitir que o funcionário cadastre o habitat (nome, tipo, capacidade e quantidade de animal).|
-| `RF08` | O sistema deve permitir que o funcionário cadastre o animal (espécie, porte, idade, sexo, peso e descrição). |
-| `RF09` | O sistema deve permitir que o funcionário cadastre a dieta (nome do animal, hora da alimentação, quantidade de alimento, descrição).|
-| `RF10` | O sistema deve permitir que o usuário cadastre prontuários médicos (histórico médico, diagnóstico, vacinação, alergia, observações).  |
-| `RF11` | O sistema deve permitir que o funcionário altere, exclua e consulte os cadastros dos usuários, animais, habitats.|
+| `RF01` | A aplicação deve permitir o cadastro do usuário.|
+| `RF02` | A aplicação deve permitir que o usuário depois de cadastrado, tenha acesso ao Login para conseguir entrar na tela Home do aplicativo.|
+| `RF03` | A aplicação deve permitir que o usuário possa scanner os QRCode que estarão espalhados pelo parque.|
+| `RF04` | A aplicação deve fornecer um mapa virtual, contendo as áreas contidas no parque, facilitando a busca pelo QRCode.|
+| `RF05` | Após scanear os QRCode, a aplicação deve fornecer Cards - que contém informações do animal|
+| `RF06` | A aplicação deve permitir acesso a câmera do usuário, para que o mesmo possa completar os álbuns dos animais e, dessa forma, preenche-las com a imagem dos mesmos.|
 
 </details>
 
@@ -80,14 +75,11 @@
 
 | Nome | Tipo| Descrição |
 | :---         |     :---:      |          ---: |
-| RF01   | Segurança | Somente os usuários cadastrados podem usar o sistema. |
-| RF02     | Segurança| Somente os usuários cadastrados como “funcionário” podem ter acesso aos dois níveis de acesso do sistema (funcionário e usuário comum).|
-| RF03   | Segurança | O sistema deve ter recursos de backup automático e ser capaz de restaurar dados em caso de falhas ou perda de informações. |
-| RF04   | Usabilidade| do o sucesso ou insucesso de cadastramento seja inclusão, exclusão ou alteração devem aparecer por uma mensagem. |
-| RF04   | Usabilidade| A interface do sistema deve ser intuitiva, de fácil utilização e com boa usabilidade. |
-| RF06   | Desempenho| O sistema deve responder rapidamente às solicitações dos usuários, mesmo durante períodos de pico de uso. |
-| RF07   | Desempenho| O sistema deve ser de fácil manutenção, com atualizações e correções de bugs realizadas sem interrupções significativas. |
-| RF08   | Probabilidade| O sistema deve ser projetado de forma a ser executado em navegadores web. |
+| RF01   | Segurança | Somente os usuários cadastrados podem usar o aplicativo. |
+
+| RF02   | Usabilidade| Todo o sucesso ou insucesso de cadastramento e do login, seja por erro ortográfico ou não compatibilidade com as normais, devem aparecer por uma mensagem. |
+| RF03   | Usabilidade| A interface do sistema deve ser intuitiva, de fácil utilização e com boa usabilidade. |
+| RF04   | Desempenho| O sistema deve responder rapidamente às solicitações dos usuários, mesmo durante períodos de pico de uso. |
 
 
 </details>
@@ -102,10 +94,10 @@
 
 | Nome| Descrição|
 | --- | --- |
-| `RF01` | O sistema deve garantir que todas as licenças e permissões necessárias para operar o zoológico estejam atualizadas e em conformidade..|
-| `RF02` | O banco de dados do sistema deve ser implementado com MSQL server.|
-| `RF03` | O sistema deve seguir as normas reconhecidas internacionalmente para garantir a segurança dos dados, como a ISO 27001.|
-| `RF04` | O sistema deve cumprir todas as leis e regulamentações locais, estaduais e federais relacionadas ao bem-estar e cuidado dos animais mantidos no zoológico.|
-| `RF05` | O sistema deve ser localhost. |
+| `RF01` | A aplicação deve garantir que todas as licenças e permissões necessárias para operar o zoológico estejam atualizadas e em conformidade..|
+| `RF02` | O banco de dados da aplicação deve ser implementado com MSQL server.|
+| `RF03` | A aplicação deve seguir as normas reconhecidas internacionalmente para garantir a segurança dos dados, como a ISO 27001.|
+| `RF04` | A aplicação deve cumprir todas as leis e regulamentações locais, estaduais e federais relacionadas ao bem-estar e cuidado dos animais mantidos no zoológico.|
+| `RF05` | A aplicação deve ser localhost. |
 
 </details>

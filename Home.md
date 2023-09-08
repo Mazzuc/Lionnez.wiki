@@ -17,7 +17,8 @@ Características inicias do projeto
 
 </details>
 
-## :computer: Desenvolvedores
+
+## 💻 Desenvolvedores
 
 
 <details close="part4">
@@ -35,7 +36,7 @@ Características inicias do projeto
 **Curso:** Desenvolvimento de Sistemas;<br><br>
 
 
- ## :pushpin: Identidade Visual <br>
+ ## 📌 Identidade Visual <br>
  Logo disponível em: ("https://www.figma.com/file/w0VV8BlFHCfYQUzdpNb9bV/Prot%C3%B3tipo-App-Harry-Potter---API?type=design&node-id=0%3A1&t=JSIeGcGgULknkfwW-1")<br>
 <details close="part1">
 <summary><b>Logo da Empresa</summary></b>
@@ -49,6 +50,8 @@ Características inicias do projeto
 
 </details><br>
 
-## :hammer: Missão e Valores
+  
+
+## 🖇️  Missão e Valores
 <p Align="justify"> ﾠ ﾠ ﾠﾠA Lionnez oferece a maior variedade de tecnológicos do mercado, sendo ilustre em fornecer softwares de qualidade para quaisquer empreendimentos. Além do nosso total comprometimento, visamos pela responsabilidade - com o objetivo de fornecer um excelente resultado, sendo guiado pela agilidade, flexibilidade e criatividade, no intuito de alcançar o ideal sistema para o cliente. Diferenciada das demais, a Lionnez é o lugar o qual as pessoas procuram para dar um nome as suas ideias, obter um sistema profissional, atrair clientes e gerenciar seu trabalho.  </p>
 

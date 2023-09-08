@@ -1,5 +1,5 @@
 
-## :chart_with_upwards_trend:  Diagramas e Modelos:
+## 📉  Diagramas e Modelos:
 <details close="classe">
 
 

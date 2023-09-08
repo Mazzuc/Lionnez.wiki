@@ -76,10 +76,9 @@
 | Nome | Tipo| Descrição |
 | :---         |     :---:      |          ---: |
 | RF01   | Segurança | Somente os usuários cadastrados podem usar o aplicativo. |
-
 | RF02   | Usabilidade| Todo o sucesso ou insucesso de cadastramento e do login, seja por erro ortográfico ou não compatibilidade com as normais, devem aparecer por uma mensagem. |
-| RF03   | Usabilidade| A interface do sistema deve ser intuitiva, de fácil utilização e com boa usabilidade. |
-| RF04   | Desempenho| O sistema deve responder rapidamente às solicitações dos usuários, mesmo durante períodos de pico de uso. |
+| RF03   | Usabilidade | A interface do sistema deve ser intuitiva, de fácil utilização e com boa usabilidade. |
+| RF04   | Desempenho | O sistema deve responder rapidamente às solicitações dos usuários, mesmo durante períodos de pico de uso. |
 
 
 </details>

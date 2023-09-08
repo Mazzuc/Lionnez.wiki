@@ -1,5 +1,4 @@
 
-## 📉  Diagramas e Modelos:
 <details close="classe">
 
 

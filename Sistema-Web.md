@@ -17,9 +17,23 @@
 
 ## 💻  Protótipo da Aplicação:
 
+
+<details close="part1">
+<summary><b>Logo da Empresa - Desenvolvedora</summary></b>
+
+<h1 align="center"><img src= "https://github.com/Mazzuc/Lionnez/assets/101806906/1d763a7b-1033-4c07-b4ec-d71f61d23227" heigth="700px" width="900px"/></h1>
+
+<h1 align="center"><img src= "https://github.com/Mazzuc/Lionnez/assets/101806906/c7af5f85-ac29-4112-a21f-385768e17192" heigth="700px" width="900px"/></h1>
+
+<h1 align="center"><img src= "https://github.com/Mazzuc/Lionnez/assets/101806906/89eb3e93-cd2d-4b46-a09c-1349f999b8f9" heigth="700px" width="900px"/></h1>
+<br>
+</details>
+
 <details close="classee">
+
 <summary><b>Design do Sistema:</summary></b>
 </details>
+
 <br>
 
 ## 🗺️ Mapa de Navegação da Aplicação:

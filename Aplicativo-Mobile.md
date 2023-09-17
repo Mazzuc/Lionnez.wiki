@@ -1,5 +1,7 @@
-<h1 align="center"><img src="https://github.com/Mazzuc/Lionnez/assets/101806906/c7af5f85-ac29-4112-a21f-385768e17192" heigth="250px" width="1050px"/></h1>
+<h1 align="center"><img src="https://github.com/Mazzuc/Lionnez/assets/101806906/73cc1cbf-2bb2-46a1-89ff-45e82250aa06" heigth="250px" width="350px"/></h1>
 <br>
+
+
 
  <details open="sumarioo">
  <summary><b>Sumário:</summary></b>

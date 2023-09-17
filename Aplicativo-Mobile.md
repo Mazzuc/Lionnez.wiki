@@ -2,7 +2,6 @@
 <br>
 
 
-
  <details open="sumarioo">
  <summary><b>Sumário:</summary></b>
   
@@ -21,9 +20,22 @@
 ## 💻  Protótipo da Aplicação:
 
 <details close="classee">
-<summary><b>Design do Sistema:</summary></b>
+<summary><b>Design da Aplicação:</summary></b>
 </details>
-<br>
+
+
+<details close="partoutro">
+<summary>Logo da Empresa - Zoólogico</summary></b>
+
+<h1 align="center"><img src= "https://github.com/Mazzuc/Lionnez/assets/101806906/5bbb921e-f317-4203-8ea1-7fe2be5d80cb" heigth="250px" width="350px"/></h1>
+
+<h1 align="center"><img src= "https://github.com/Mazzuc/Lionnez/assets/101806906/102296e1-e23e-4374-aeb7-e750e9fc1576" heigth="250px" width="350px"/></h1>
+
+<h1 align="center"><img src= "https://github.com/Mazzuc/Lionnez/assets/101806906/9f4eb9eb-10e1-4a86-8a9e-f34bea0d9c0a" heigth="250px" width="350px"/></h1>
+
+<h1 align="center"><img src= "https://github.com/Mazzuc/Lionnez/assets/101806906/44e6b83e-a36e-45b8-b886-3ee28b046718" heigth="250px" width="350px"/></h1>
+
+</details><br>
 
 ## 🗺️ Mapa de Navegação da Aplicação:
 <details close="classee">
@@ -43,7 +55,7 @@
 
 
 <summary><b>Diagrama de Caso de Uso (Aplicativo- Zoologico)</summary></b>
-<h1 align="center"><img src= "https://github.com/Mazzuc/Lionnez/assets/101806906/28a466ec-c80e-4fcc-b7ef-416a6f269283" heigth="600px" width="800px"/></h1>
+<h1 align="center"><img src= "https://github.com/Mazzuc/Lionnez/assets/101806906/afcb1e5e-2ebc-4798-9071-4925a3fbb330" heigth="600px" width="800px"/></h1>
 </details>
  
 

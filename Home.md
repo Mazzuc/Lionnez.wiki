@@ -1,5 +1,3 @@
-Características inicias do projeto
-
 
 <h1 align="center"><img src= "https://github.com/Mazzuc/Lionnez/assets/101806906/126bbb37-ca08-4b2b-b6cb-4e5f15dc1fa2" heigth="250px" width="1050px"/></h1>
 

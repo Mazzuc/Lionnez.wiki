@@ -26,11 +26,13 @@
 
 
 <details close="partoutro">
+
 <summary>Logo da Empresa - Zoólogico</summary></b>
 
-<h1 align="center"><img src= "https://github.com/Mazzuc/Lionnez/assets/101806906/5bbb921e-f317-4203-8ea1-7fe2be5d80cb" heigth="250px" width="350px"/></h1>
+<h1 align="center"><img src= "https://github.com/Mazzuc/Lionnez/assets/101806906/043c53e4-dc50-4436-9efb-0e7fbf3ff4ad" heigth="250px" width="350px"/></h1>
 
-<h1 align="center"><img src= "https://github.com/Mazzuc/Lionnez/assets/101806906/102296e1-e23e-4374-aeb7-e750e9fc1576" heigth="250px" width="350px"/></h1>
+<h1 align="center"><img src= "https://github.com/Mazzuc/Lionnez/assets/101806906/21e7cab4-a443-4bf5-8cfb-1cbaa19b8170" heigth="250px" width="350px"/></h1>
+
 
 <h1 align="center"><img src= "https://github.com/Mazzuc/Lionnez/assets/101806906/9f4eb9eb-10e1-4a86-8a9e-f34bea0d9c0a" heigth="250px" width="350px"/></h1>
 

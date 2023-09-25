@@ -67,8 +67,8 @@
 
 <details close="classee">
 <summary><b>Diagrama de Sequência (Sistema - Zoologico)</summary></b>
-<h1 align="center"><img src= "https://github.com/Mazzuc/Lionnez/assets/101806906/24cd4fa2-0596-4d90-873b-af5656b7cb54" heigth="500px" width="700px"/></h1><br>
-<h1 align="center"><img src= "https://github.com/Mazzuc/Lionnez/assets/101806906/648bcb12-c2f4-4845-970b-48b11e95af52" heigth="500px" width="700px"/></h1><br>
+<h1 align="center"><img src= "https://github.com/Mazzuc/Lionnez/assets/101806906/9f6ee08a-3389-4b0a-8009-faced4b44882" heigth="500px" width="700px"/></h1><br>
+<h1 align="center"><img src= "https://github.com/Mazzuc/Lionnez/assets/101806906/2aaf8f18-fdff-48e5-b3bc-208151e4add2" heigth="500px" width="700px"/></h1><br>
 <h1 align="center"><img src= "https://github.com/Mazzuc/Lionnez/assets/101806906/08e042f5-f30f-4481-8716-3da06de6460f" heigth="500px" width="700px"/></h1>
 
 

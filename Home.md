@@ -33,7 +33,7 @@
 
 
  ## 📌 Identidade Visual <br>
- Logo disponível em: ("https://www.figma.com/file/w0VV8BlFHCfYQUzdpNb9bV/Prot%C3%B3tipo-App-Harry-Potter---API?type=design&node-id=0%3A1&t=JSIeGcGgULknkfwW-1")<br>
+ <br>
 <details close="part1">
 <summary><b>Logo da Empresa - Desenvolvedora</summary></b>
 

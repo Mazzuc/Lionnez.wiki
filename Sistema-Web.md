@@ -32,6 +32,17 @@
 <details close="classee">
 
 <summary><b>Design do Sistema:</summary></b>
+
+<br>
+Link do Protótipo: https://www.figma.com/file/F7OX26QJnrtUpOqyt9DAXR/Untitled?type=design&node-id=441-2&mode=design&t=sChjo184sHeVJOua-0
+<br>
+<bR>
+
+![Group 2 (1)](https://github.com/Mazzuc/Lionnez/assets/101806906/f657bfec-31a2-4f32-9ae6-ea296d33b27c)
+
+
+
+
 </details>
 
 <br>

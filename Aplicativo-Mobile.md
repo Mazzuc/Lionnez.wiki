@@ -22,6 +22,18 @@
 
 <details close="classee">
 <summary><b>Design da Aplicação:</summary></b>
+
+
+Acesso ao Protótipo: https://www.figma.com/file/lM8prOijhvRA1yvbeBouOw/Untitled?type=design&node-id=626-1052&mode=design&t=p6ImO5DRPWNCjmpm-0
+
+Modo Escuro:
+![Group 51 - Copia](https://github.com/Mazzuc/Lionnez/assets/101806906/1d2b467c-21a2-43b2-b11d-84431cd7ce75)<br>
+<bR>
+Modo Claro:
+![Group 52](https://github.com/Mazzuc/Lionnez/assets/101806906/6db65621-d2bb-4a91-b321-327748d0f47e)
+
+
+
 </details>
 
 
@@ -57,7 +69,7 @@
 <br>
 
 
-## 📂 Diagramas e Modelos:
+## 📂 Diagramas:
 <details close="classe">
 
 
@@ -66,27 +78,9 @@
 </details>
  
 
-<details close="classee">
-<summary><b>Modelo Entidade Relacionamento (Sistema - Zoologico)</summary></b>
-<h1 align="center"><img src= "https://github.com/Mazzuc/Lionnez/assets/101806906/917e9ddc-5720-44ae-b897-9f388b0c867c" heigth="800px" width="1000px"/></h1>
-</details>
 
 
-
-<details close="classee">
-<summary><b>Diagrama de Sequência (Sistema - Zoologico)</summary></b>
-<h1 align="center"><img src= "https://github.com/Mazzuc/Lionnez/assets/101806906/dc6a399d-c171-4c63-a10f-2de2a878b1e7" heigth="800px" width="1000px"/></h1>
-</details>
-
-<details close="classee">
-<summary><b>Diagrama de Classes (Sistema - Zoologico)</summary></b>
-<h1 align="center"><img src= "https://github.com/Mazzuc/Lionnez/assets/101806906/3e679674-2744-47c0-a959-9872719445ad" heigth="600px" width="800px"/></h1>
-</details> <br>
-
-
-
-
-
+<br>
 
 
 ## 📄  Lista de Requisitos:
